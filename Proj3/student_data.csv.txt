@@ -1,0 +1,16 @@
+Name,City,Department,Marks
+Rajeev,Patna,CSE,90
+Amit,Delhi,CSE,85
+Rohan,Patna,ECE,78
+Priya,Delhi,CSE,92
+Neha,Mumbai,ECE,
+Rahul,Patna,CSE,85
+Rajeev,Patna,CSE,90
+Ankit,Mumbai,IT,75
+Pooja,Delhi,IT,88
+Karan,Patna,ECE,60
+Sneha,Lucknow,IT,81
+Vikas,Jaipur,CSE,
+Anjali,Delhi,ECE,95
+Saurav,Patna,CSE,73
+Ritika,Mumbai,IT,84
